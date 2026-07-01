@@ -1,0 +1,5 @@
+.env
+venv
+__pycache__
+doctors.txt
+.pytest_cache

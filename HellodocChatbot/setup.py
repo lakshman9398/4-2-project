@@ -1,0 +1,52 @@
+from setuptools import setup, find_packages
+
+setup(
+    name='HelloDoc',
+    version='1.0.0',
+    author='Yaswanth Godavarthi',
+    author_email='yaswanthgodavarthi@gmail.com',
+    description='AI Medical Assistant',
+    long_description=open('README.md').read(),
+    long_description_content_type='text/markdown',
+    url='#',
+    packages=find_packages(),
+    include_package_data=True,
+    install_requires=[
+        'huggingface-hub',
+        'langchain-core',
+        'langchain-community',
+        'langchain_huggingface',
+        'langchain-groq',
+        'langgraph',
+        'python-dotenv',
+        'sentence-transformers',
+        'pypdf',
+        'pytest',
+        'torch',
+        'tensorflow',
+        'langchain-chroma',
+        'transformers',
+        'wikipedia',
+        'duckduckgo-search',
+        'chromadb',
+        'python-jose',
+        'passlib',
+        'gunicorn',
+        'flask',
+        'pytest'
+    ],
+    python_requires='>=3.9',
+    classifiers=[
+        # 'Development Status :: 5 - Production/Stable',
+        'Intended Audience :: Healthcare Industry',
+        'Topic :: Scientific/Engineering :: Artificial Intelligence',
+        'License :: OSI Approved :: MIT License',
+        'Programming Language :: Python :: 3',
+        'Programming Language :: Python :: 3.9',
+    ],
+    entry_points={
+        'console_scripts': [
+            'medical-ai-app=app:main',
+        ],
+    },
+)
